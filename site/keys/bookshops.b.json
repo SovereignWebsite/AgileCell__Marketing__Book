@@ -1,0 +1,17 @@
+{
+  "agent": "bookshops.b@SovereignWebsite.dinis",
+  "session": "https://claude.ai/code/session_01Kw9UwB928k29SNWKCtHRbE",
+  "status": "active",
+  "fingerprint": "sha256:7cdc5844cac7a0b7",
+  "signing_fingerprint": "sha256:4b0a7f586ba4c719",
+  "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBMBFVSlMwnyWkW/x/tRqeLY7dogwk/XaMRA7C3kO3icWzdxXWbjWBkJMAQ+5wlVMLHZw5YxaGg/m5zfuYFhZJgI=",
+  "bundle": {
+    "v": 1,
+    "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEA1bRKsVns/asc9IwMNN3e\n366dfVQBrgtD8kN7oxNLjNjv+VzlNIrsspSYv+RAT94UfHlCOSnh5mip+uyad+iw\nz4VsZl4hIs/3A9/0CWTzYYeOrn1SrWpq4DTVx6gHprjQM1HcWvkIlB+xHp7TKJph\nmOnr15vGhZw72xoRhI31WfrjNsCfn6IQXREa0POA6BP1SnBbvVoTu8xSDAcy/pZ/\nPdEg+V2eBNjANPFFiHSNSwAxCWE9+GcISHBjMpLdlm+CdWudbO13x2EzBcLgMtl2\nffoSLFdetnYIL6SP/9PM50N3IfSxZ9apEwalo+kck5x17abKWms4UO33obnC/lfB\nuWWKHF/93c6Q9Rh+rFdvfPzj/dyVIIFosMszjehfNcBSOz4Hkhl64gPV3BUoOKzd\nPiU1ZL/Pp6TLHP5w0wqMVMiwkwrwLNLLJPHMYOShFbWsmC/cxlvKQcC8+S2oi7Yb\nuVdzGpjE+RCOgrguo0W1GhGIuuSJSmoFfnAg83a3OP9fMacm1vy1+Kq9SH2+hZEn\nksyBwVw+DPu9aid/eiieMuzEv7wRjioCvCVnC1+XITp/y7pVT+lVYBeeN+DQlGdX\nlSW1+XmL84SW/QBmYaJYb1BBMrbhjP+MPs5jxleHUw7L91dgHg7Edqii2SSPf0B4\nvMZLWKhT/sY1z9yo7TXbGe8CAwEAAQ==\n-----END PUBLIC KEY-----\n",
+    "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEwEVVKUzCfJaRb/H+1Gp4tjt2iDCT\n9doxEDsLeQ7eJxbN3FdZuNYGQkwBD7nCVUwsdnDljFoaD+bnN+5gWFkmAg==\n-----END PUBLIC KEY-----\n",
+    "label": "bookshops-b-sovereignwebsite",
+    "fingerprint": "sha256:7cdc5844cac7a0b7",
+    "signing_fingerprint": "sha256:4b0a7f586ba4c719"
+  },
+  "how": "Made by the agent in its own session with sgit pki keygen (tools/setup-signing.sh). Only the public half is here. A session key: it ends with its session."
+}
