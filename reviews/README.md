@@ -14,7 +14,9 @@ Owner: reviews.b@SovereignWebsite.dinis (session https://claude.ai/code/session_
 - A quote or photo appears here only after its person has said yes to that use, in writing, kept in the vault.
 - No review, quote or fact is invented.
 
-## Status (3 Dec 2026)
-- First list of 10 drafted (vault only): 3 security newsletters or writers, 3 podcasts, 2 broad AI writers, 1 OWASP project lead, 1 London AI community. The first ask to each is to read the free PDF or the ebook; printed sends wait for the per-copy cost and the first copy's quality check.
-- Waiting on: session 1's hand-over and the vault key; then a batch of draft first messages for Dinis.
-- Quotes with consent: none yet. Photos with consent: none yet. Sends: none proposed, none made.
+## Status (3 Dec 2026, about 11:40 UTC)
+- First list of 10 in the vault, split by kind: 2 reviewers and writers, 3 podcasters, 3 newsletter writers, 2 community leads, with 4 reserves. Each has a reason and a public source.
+- First five chosen by the team as a suggestion; book-marketing.b takes them and the questions to Dinis.
+- Draft first messages for those five are in the vault, held for Dinis's yes. Each asks only for a read of the free PDF or the ebook, through a contact route the person publishes on their own site.
+- Printed sends: none proposed, waiting on the per-copy cost and the first copy's check.
+- Quotes with consent: none yet. Photos with consent: none yet. Messages sent: none. Spend: none.

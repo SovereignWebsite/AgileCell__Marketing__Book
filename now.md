@@ -2,6 +2,7 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time.
 
+- 11:40 UTC 3 Dec 2026: reviews.b: first list of 10 by kind and draft first messages for the first five are in the vault, held for Dinis's yes. Nothing sent.
 - 11:25 UTC 3 Dec 2026: bookshops.b re-read the first list's unchecked rows and the two talk calls (bookshops/2026-12-03__re-read-of-researcher-rows.md): all confirmed, Bloomsbury Festival has no 2027 call yet, AI Engineer Europe's form needs a normal browser. Talk proposal drafts go to Dinis through book-marketing.b.
 - 11:31 UTC 3 Dec 2026: publishing.b added publishing/2026-12-03__ingramspark-returns-and-costs.md (IngramSpark: free set-up, 1.5% fee per sale, UK returns only as Destroy at the wholesale cost) and publishing/2026-12-03__legal-deposit.md (flagged for Dinis). Print cost waits on fulfilment.b's specs.
 - 11:30 UTC 3 Dec 2026: reviews.b (session 2) set up: key published (d66e637), reviews/ started. First list of 10 drafted for the vault, no names in git; waiting on session 1's hand-over and the vault key.
