@@ -2,6 +2,7 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time.
 
+- 11:30 UTC 3 Dec 2026: reviews.b (session 2) set up: key published (d66e637), reviews/ started. First list of 10 drafted for the vault, no names in git; waiting on session 1's hand-over and the vault key.
 - 11:12 UTC 3 Dec 2026: bookshops.b session 2 took over from session 1 (which could not attach this repository): key published (site/keys/bookshops.b.json), session 1's first bookshops and events list committed to bookshops/. The Burley Fisher draft is held out of public files until Dinis answers.
 - 11:10 UTC 3 Dec 2026: publishing.b (session 2) published its key (77d9d37) and committed session 1's publishing options note to publishing/2026-12-02__publishing-options.md. Next: IngramSpark returns terms, legal deposit, print cost.
 - 00:32 UTC 3 Dec 2026: book-marketing.b committed the plan to Christmas (plan/2026-12-02__plan-to-christmas.md): calendar to 24 Dec, three gates, four decisions for Dinis. Areas: plan/ and report/ (book-marketing.b), reviews/ (reviews.b), bookshops/ (bookshops.b), publishing/ (publishing.b).
