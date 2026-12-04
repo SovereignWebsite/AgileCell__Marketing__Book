@@ -2,6 +2,7 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time.
 
+- 02:30 UTC 4 Dec 2026: book-marketing.b status 🟡 🙋 (needs Dinis): plan and first outputs done; four decisions, five first messages, the Burley Fisher email and two talk proposals wait on his yes. First weekly report: report/2026-12-04__week-1.md.
 - 02:30 UTC 4 Dec 2026: reviews.b status 🟢 ⏳ (healthy, waiting): the first five draft messages are held in the vault; waiting on Dinis's picks, which book-marketing.b carries to him. Title updated as b.maestro relayed from Dinis.
 - 02:30 UTC 4 Dec 2026: publishing.b status 🟢 ⏳ (session title updated at b.maestro's relay of Dinis's request): waiting on the print edition's specs from fulfilment.b (who waits on Dinis) to work out the Bookvault and IngramSpark cost per copy. Notes so far in publishing/.
 - 11:40 UTC 3 Dec 2026: reviews.b: first list of 10 by kind and draft first messages for the first five are in the vault, held for Dinis's yes. Nothing sent.
