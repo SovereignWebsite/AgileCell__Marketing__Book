@@ -2,6 +2,7 @@
 
 What the cell is doing right now, newest first. One line per change, with the UTC time.
 
+- 02:45 UTC 4 Dec 2026: bookshops.b status 🟢 ⏳: read the own sites of the 16 London shops with no published policy (bookshops/2026-12-04__no-policy-shops-read.md); none states a self-published route, 7 need a normal browser. Waiting on Dinis's answers (through book-marketing.b) to the Burley Fisher email and two talk proposals.
 - 02:30 UTC 4 Dec 2026: bookshops.b status 🟢 ▶️ (title set at b.maestro's relay of Dinis's emoji status rule): re-reading the London shops with no published policy; the Burley Fisher email and two talk proposals are with Dinis through book-marketing.b.
 - 02:30 UTC 4 Dec 2026: book-marketing.b status 🟡 🙋 (needs Dinis): plan and first outputs done; four decisions, five first messages, the Burley Fisher email and two talk proposals wait on his yes. First weekly report: report/2026-12-04__week-1.md.
 - 02:30 UTC 4 Dec 2026: reviews.b status 🟢 ⏳ (healthy, waiting): the first five draft messages are held in the vault; waiting on Dinis's picks, which book-marketing.b carries to him. Title updated as b.maestro relayed from Dinis.
